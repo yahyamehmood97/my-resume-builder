@@ -1,4 +1,4 @@
-# [Project Name] — Free Resume Builder
+# [Resume Con] — Free Resume Builder
 
 A fast, user-friendly, free resume builder that helps job seekers create clean, ATS-friendly resumes without paywalls or watermarks.
 
